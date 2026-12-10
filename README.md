@@ -1,16 +1,18 @@
-## Hi there 👋
+Hi There 👋Iam Tanaka, a 3rd-year Security and Network Engineering student with a strong foundation in intermediate networking concepts and a passion for building robust digital infrastructures. Aspiring to become a Network Engineer, Security Analyst, or Cloud Architect.
 
-<!--
-**Tanaka-Mavindidze/Tanaka-Mavindidze** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+MY GOALS 🎯
+* To bridge the gap between theoretical network design and practical implementation
+* To create secure, scalable enterprise environments.
+* To support my learning and projects
+* utilization of a variety of industry-standard tools and virtual environments 
 
-Here are some ideas to get you started:
+My Toolkit 🧰
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+* Network Simulation: Cisco Packet Tracer for designing and testing network architectures.
+* Virtual Environments: Ubuntu and Kali Linux for hands-on system testing and security analysis.
+* Network Analysis: Wireshark for inspecting network traffic and understanding protocols.
+
+Easiest & Quickest Way To Reach Me 
+
+📧 : mavindidzet@icloud.com.
+☎️ : 064 697 6000
