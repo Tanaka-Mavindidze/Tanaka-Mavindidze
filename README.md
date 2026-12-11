@@ -15,4 +15,4 @@ My Toolkit 🧰
 Easiest & Quickest Way To Reach Me 
 
 📧 : mavindidzet@icloud.com.
-☎️ : 064 697 6000
+
