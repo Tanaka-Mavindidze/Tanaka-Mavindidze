@@ -1,4 +1,4 @@
-Hi There 👋Iam Tanaka, a 3rd-year Security and Network Engineering student with a strong foundation in intermediate networking concepts and a passion for building robust digital infrastructures. Aspiring to become a Network Engineer, Security Analyst, or Cloud Architect.
+Hi There 👋I am Tanaka, a 3rd-year Security and Network Engineering student with a strong foundation in intermediate networking concepts and a passion for building robust digital infrastructures. Aspiring to become a Network Engineer, Security Analyst, or Cloud Architect.
 
 MY GOALS 🎯
 * To bridge the gap between theoretical network design and practical implementation
